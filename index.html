@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Fist Boxing</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <style>
+        html{scroll-behavior: smooth;}
+    </style>
+
+    <!--Navigation Bar-->
+    <nav class="bg-gray-950 text-white sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex justify-between items-center h-16">
+                <!--Logo-->
+                <div class="text-2xl font-bold text-red-500">
+                    Iron<span class="text-amber-500">Fist</span> Boxing
+                </div>
+
+                <!--Menu--> 
+                <div class="hidden md:flex space-x-8">
+                    <a class="hover:text-red-400" href="#home">Home</a>
+                    <a class="hover:text-red-400" href="#punch">Techniques</a>
+                    <a class="hover:text-red-400" href="#combo">Combination</a>
+                    <a class="hover:text-red-400" href="#defence">Defence</a>
+                    <a class="hover:text-red-400" href="#drill">Training</a>
+                    <a class="hover:text-red-400" href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!--Hero Section-->
+    <section id="home" class="bg-gray-950 text-white py-50 bg-cover bg-center h-screen text-white"
+        style="background-image: url(./images/boxer.jpg);">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center ">
+            <div class="md:w-1/2 space-y-6 ">
+                <h1 class="text-5xl font-bold leading-tight">Learn the art of <span class="text-red-500">Boxing!</span>
+                </h1>
+                <p class="text-gray-400 text-lg">Master Punches, combination, defence techniques and training drills
+                    used by proffesional fighters.</p>
+                <div class="flex gap-4">
+                    <button class="bg-red-500 hover:bg-red-600 px-6 py-3 rounded-lg font-semibold">Start
+                        Training</button>
+                    <button class="border border-gray-500 px-6 py-3 rounded-lg hover:border-white ">View
+                        Techniques</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Punch Technique-->
+    <section id="punch" class="bg-gray-900 text-white py-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-4">Boxing Punch Techniques</h2>
+            <p class="text-center text-gray-400 mb-12">Master the six fundamental punches used by fighters.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!--Jab-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition flex" data-aos="flip-left">
+                    <!--<img src="./images/jab.png" alt="Jab" class="w-full h-30 object-cover rounded-lg mb-4">-->
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Jab</h3>
+                        <p class="text-gray-400">Fast Straight lead hand punch used to control distance.</p>
+                        <p class="text-red-400 mt-4 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i>  Tip: Snap the punch and bring the hand back quickly.</p>
+                    </div>
+                </div>
+
+                <!--Cross-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition flex" data-aos="flip-up">
+                    <!--<img src="./images/cross.png" alt="Jab" class="w-full h-30 object-cover rounded-lg mb-4">-->
+                    <div>
+                        <h3 class="text-xl font-semibold mb-2">Cross</h3>
+                        <p class="text-gray-400">Powerful straight Punch thrown with the rear hand.</p>
+                        <p class="text-red-400 mt-4 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Rotate your hips and rear foot power.</p>
+                    </div>
+                </div>
+
+                <!--Lead Hook-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition" data-aos="flip-right">
+                    <h3 class="text-xl font-semibold mb-2">Lead Hook</h3>
+                    <p class="text-gray-400">A circular punch delivered with the lead hand.</p>
+                    <p class="text-red-400 mt-4 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Pivot your lead foot and rotate the torso.</p>
+                </div>
+
+                <!--Rear Hook-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition" data-aos="flip-left">
+                    <h3 class="text-xl font-semibold mb-2">Rear Hook</h3>
+                    <p class="text-gray-400">Strong hook punch thrown with the rear head.</p>
+                    <p class="text-red-400 mt-4 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Keep elbow bent and follow through the punch.</p>
+                </div>
+
+                <!--Lead UpperCut-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition" data-aos="flip-down">
+                    <h3 class="text-xl font-semibold mb-2">Rear UpperCut</h3>
+                    <p class="text-gray-400">Upward punch targeting the chin or body.</p>
+                    <p class="text-red-400 mt-4 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Bend knees and drive upward from the legs.</p>
+                </div>
+
+                <!--Rear UpperCut-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition" data-aos="flip-right">
+                    <h3 class="text-xl font-semibold mb-2">Rear UpperCut</h3>
+                    <p class="text-gray-400">Powerful upward punch thrown with the rear hand</p>
+                    <p class="text-red-400 mt-4 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Dip slightly and explode upward.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Boxing Combos-->
+    <section id="combo" class="bg-gray-950 text-white py-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-4">Boxing combination</h2>
+            <p class="text-center text-gray-400 mb-12">Learn basic punch combinations used by proffesional fighters.</p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!--Combo 1-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-3 text-red-500">1-2</h3>
+                    <p class="text-gray-400">Jab followed by a cross. The most fundamental boxing combination.</p>
+                    <p class="mt-4 text-sm text-gray-500"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Snap the jab quickly then rotate hips for the cross.</p>
+                </div>
+
+                <!--Combo 2-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-3 text-red-500">1-2-3</h3>
+                    <p class="text-gray-400">Jab- Cross- Lead hook. A powerful offensive combination</p>
+                    <p class="mt-4 text-sm text-gray-500"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Pivot your lead foot when throwing the hook.</p>
+                </div>
+
+                <!--Combo 3-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-3 text-red-500">1-1-2</h3>
+                    <p class="text-gray-400">Double Jab followed by a cross. Great for breaking the gaurd.</p>
+                    <p class="mt-4 text-sm text-gray-500"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Keep the jabs fast and light.</p>
+                </div>
+
+                <!--Combo 4-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-3 text-red-500">2-3-2</h3>
+                    <p class="text-gray-400">Cross- Lead Hook- Cross. A classic power combination.</p>
+                    <p class="mt-4 text-sm text-gray-500"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Rotate the hips fully for maximum power.</p>
+                </div>
+
+                <!--Combo 5-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-3 text-red-500">3-2</h3>
+                    <p class="text-gray-400">Lead hook followed by a cross. Effective in close range</p>
+                    <p class="mt-4 text-sm text-gray-500"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Keep your gaurd up after the hook.</p>
+                </div>
+
+                <!--Combo 6-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-3 text-red-500">2-5-2</h3>
+                    <p class="text-gray-400">Cross- Lead UpperCut- Cross. Great for breaking tight defence.</p>
+                    <p class="mt-4 text-sm text-gray-500"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Bend your knees before throwing the uppercut.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Defence-->
+    <section id="defence" class="bg-gray-900 text-white py-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-4">Boxing Defence techniques</h2>
+            <p class="text-center text-gray-400 mb-12">Learn Essential defence moves used by proffesional fighters.</p>
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!--Slip-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Slip</h3>
+                    <p class="text-gray-400">Move your head slightly to the side to avoid a straight punch.</p>
+                    <p class="text-red-400 mt-3 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Keep your eyes on the opponent while slipping</p>
+                </div>
+
+                <!--Block-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Block</h3>
+                    <p class="text-gray-400">Use your gloves and arms to absorb imcoming attacks and punches.</p>
+                    <p class="text-red-400 mt-3 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Keep your gaurd tight and elbows close.</p>
+                </div>
+
+                <!--Parry-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Parry</h3>
+                    <p class="text-gray-400">Redirect the opponent's punch with a small hand movement.</p>
+                    <p class="text-red-400 mt-3 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Parry lightly and prepare to counter.</p>
+                </div>
+
+                <!--Roll-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Roll</h3>
+                    <p class="text-gray-400">Bend your knees and roll under hooks to avoid impact.</p>
+                    <p class="text-red-400 mt-3 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Stay balanced and ready to counter-attack.</p>
+                </div>
+
+                <!--Clinch-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Clinch</h3>
+                    <p class="text-gray-400">Hold your opponent briefly to stop their attack.</p>
+                    <p class="text-red-400 mt-3 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Use Clinch when under pressure.</p>
+                </div>
+
+                <!--Footwork-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Footwork</h3>
+                    <p class="text-gray-400">Move around the ring to avoid punches and control distances.</p>
+                    <p class="text-red-400 mt-3 text-sm"><i class="fa-solid fa-bullseye text-red-300"></i> Tip: Stay light on your feet.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Training Drills-->
+    <section id="drill" class="bg-gray-900 text-white py-16">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-center text-4xl font-bold mb-4">Training Drills</h2>
+            <p class="text-center text-gray-400 mb-12">Essential Drills used by professional boxers to build speed, power and endurance.</p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!--Shadow Box-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Shadow Boxing</h3>
+                    <span class="bg-green-400 mt-2 text-xs px-2 py-1 rounded">Begineer</span>
+                    <p class="text-gray-400 mt-2">Practices punches, footwork and movement without an opponent.</p>
+                    <p class="text-gray-500 text-sm mt-2">Duration: 3 rounds x 3 mintutes</p>
+                </div>
+
+                <!--Punching Bag-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Heavy Bag</h3>
+                    <span class="bg-yellow-500 mt-2 text-xs px-2 py-1 rounded">Intermediate</span>
+                    <p class="text-gray-400 mt-2">Develop punching power and endurance on the heavy bag.</p>
+                    <p class="text-gray-500 text-sm mt-2">Duration: 4 rounds x 3 mintutes</p>
+                </div>
+
+                <!--Speed Bag-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Speed Bag</h3>
+                    <span class="bg-yellow-500 mt-2 text-xs px-2 py-1 rounded">Intermediate</span>
+                    <p class="text-gray-400 mt-2">Improve rhythm, cordination and hand speed.</p>
+                    <p class="text-gray-500 text-sm mt-2">Duration: 3 rounds x 3 mintutes</p>
+                </div>
+
+                <!--Jump Rope-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Jump Rope</h3>
+                    <span class="bg-green-400 mt-2 text-xs px-2 py-1 rounded">Begineer</span>
+                    <p class="text-gray-400 mt-2">Improve footwork, stamina and cordination.</p>
+                    <p class="text-gray-500 text-sm mt-2">Duration: 5 rounds x 2 mintutes</p>
+                </div>
+
+                <!--Mitt Work-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Mitt Work</h3>
+                    <span class="bg-red-600 mt-2 text-xs px-2 py-1 rounded">Advanced</span>
+                    <p class="text-gray-400 mt-2">Train Combinations, speed and accuuracy with a partner.</p>
+                    <p class="text-gray-500 text-sm mt-2">Duration: 4 rounds x 3 mintutes</p>
+                </div>
+
+                <!--Conditioning-->
+                <div class="bg-gray-800 p-6 rounded-xl hover:scale-105 transition">
+                    <h3 class="text-xl font-semibold mb-2">Conditioning</h3>
+                    <span class="bg-red-600 mt-2 text-xs px-2 py-1 rounded">Advanced</span>
+                    <p class="text-gray-400 mt-2">Build endurance with push ups, sit ups and core training.</p>
+                    <p class="text-gray-500 text-sm mt-2">Duration: 20 mintute curcuit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <footer class="bg-gray-950 text-gray-400 py-10">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8">
+            <div>
+                <h3 class="text-2xl font-bold text-white mb-3">Iron Fist Boxing</h3>
+                <p>Learn boxing techniques, combinations, and training drills to build strength and discipline.</p>
+            </div>
+
+            <div>
+                <h4 class="text-white font-semibold mb-3">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a class="hover:text-red-500" href="#home">Home</a></li>
+                    <li><a class="hover:text-red-500" href="#punch">Punching Techniques</a></li>
+                    <li><a class="hover:text-red-500" href="#combo">Combinations</a></li>
+                    <li><a class="hover:text-red-500" href="#defence">Defence Techniques</a></li>
+                    <li><a class="hover:text-red-500" href="#drill">Training Drills</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-white font-semibold mb-3">Contact</h4>
+                <p>Email: train@ironfistboxing.com</p>
+                <p>Phone: +91 703 345 2566</p>
+
+                <h3 class=" text-white font font-semibold">Find us on: </h3>
+                <p class="text-2xl mt-3"><i class="fa-brands fa-instagram"></i>  <i class="fa-brands fa-youtube"></i>  <i class="fa-brands fa-facebook"></i>  <i class="fa-brands fa-twitter"></i></p>
+            </div>
+        </div>
+
+        <div class="border-t border-gray-800 mt-8 pt-6 text-center text-gray-500 text-sm">
+            &copy; 2026 IronFist Boxing. &trade; All rights reserved.
+        </div>
+
+    </footer>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+
+</body>
+
+</html>
